@@ -188,7 +188,7 @@ I'm a final-year **Information Technology** student at **KJ Somaiya College of E
 
 <p align="center">
 <b>🔥 Streak</b><br/>
-<img src="https://streak-stats.demolab.com/?user=omar-h-Hashmi-rgb&theme=radical&hide_border=true" width="65%"/>
+<img src="./streak-stats.svg" width="65%"/>
 </p>
 
 <p align="center">
