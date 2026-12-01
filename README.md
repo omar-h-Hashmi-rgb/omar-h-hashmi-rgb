@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=850&lines=Hi+there%2C+I'm+Omar+Hashmi;Full+Stack+%2B+AI%2FML+Software+Engineer;Building+at+15+startups+%7C+15%2B+production+products;2x+Hackathon+Winner+%7C+YC+W24+%2F+W25" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=6C63FF&center=true&vCenter=true&width=850&lines=Hi+there%2C+I'm+Omar+Hashmi;Full+Stack+%2B+AI%2FML+Software+Engineer;Building+at+16+startups+%7C+15%2B+production+products;2x+Hackathon+Winner+%7C+YC+W24+%2F+W25" alt="Typing SVG" />
 
 </div>
 
@@ -12,7 +12,7 @@
 
 I'm a final-year **Information Technology** student at **KJ Somaiya College of Engineering, Mumbai** and a Full Stack + AI Software Engineer who likes owning things end to end — problem → architecture → code → production.
 
-- 🏢 Worked across **15 startups**, shipping **15+ production products** in fintech, healthcare, e-commerce, real estate, and AI
+- 🏢 Worked across **16 startups**, shipping **15+ production products** in fintech, healthcare, e-commerce, real estate, and AI
 - 🧠 ML Contributor at **Shipd.ai (YC W24)**
 - 🏆 **2x Hackathon Winner**, top-10 finishes in 2 more
 - 📱 Shipped multiple mobile apps to production, including apps live on the **Google Play Store**
@@ -127,11 +127,12 @@ I'm a final-year **Information Technology** student at **KJ Somaiya College of E
 ## 💼 Experience
 
 <details>
-<summary><b>Click to expand — 15 startups</b></summary>
+<summary><b>Click to expand — 16 startups</b></summary>
 <br/>
 
 | Company | Role |
 |---|---|
+| Ummah 1 | Tech Lead & Project Manager *(March 2026 – December 2026)* |
 | Frontier AI Lab *(YC W25)* | Mid-Level Full Stack Engineer |
 | Shipd.ai *(YC W24)* | ML Contributor |
 | Deccan AI *(A91 Ventures)* | Terminal Bench Expert |
@@ -196,7 +197,7 @@ I'm a final-year **Information Technology** student at **KJ Somaiya College of E
 <img src="https://img.shields.io/badge/🏆_Hackathons-2x_Winner-FFD700?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/YC-W24-FF6600?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/YC-W25-FF6600?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Startups-15-6C63FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Startups-16-6C63FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Production_Products-15%2B-6C63FF?style=for-the-badge"/>
 </p>
 
