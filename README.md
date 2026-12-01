@@ -132,7 +132,7 @@ I'm a final-year **Information Technology** student at **KJ Somaiya College of E
 
 | Company | Role |
 |---|---|
-| Ummah 1 | Tech Lead & Project Manager *(March 2026 – December 2026)* |
+| Ummah 1 | Tech Lead & Project Manager |
 | Frontier AI Lab *(YC W25)* | Mid-Level Full Stack Engineer |
 | Shipd.ai *(YC W24)* | ML Contributor |
 | Deccan AI *(A91 Ventures)* | Terminal Bench Expert |
